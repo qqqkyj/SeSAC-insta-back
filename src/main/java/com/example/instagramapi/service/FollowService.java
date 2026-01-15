@@ -29,7 +29,7 @@ public class FollowService {
         return FollowResponse.of(isFollowing, followerCount, followingCount);
     }
 
-
+    @Transactional
     public FollowResponse follow(String username, Long followerId) {
         // username => 프로필 페이지 주인
         // followerId => 화살표를 보내는 사람 (로그인한 사람)
